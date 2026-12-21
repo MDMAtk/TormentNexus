@@ -9,6 +9,12 @@ TormentNexus is the canonical, open-source codebase. **HyperNexus is not a
 separate project** — it is the rename plus cloud hosting / commercial face of
 this same codebase (see HyperNexusLLC/HyperNexus).
 
+## Watch
+
+[![HyperNexus — one control plane for your AI agents](https://i.ytimg.com/vi/t2oyur-5jRk/hqdefault.jpg)](https://www.youtube.com/shorts/t2oyur-5jRk)
+
+**HyperNexus — one control plane for your AI agents** (final-cut intro, 13s): every AI agent session in one dashboard. HyperNexus is the commercial face of this codebase — [hypernexus.site](https://hypernexus.site) · $1 for 14 days, then $50/seat/mo.
+
 ## Status
 
 **In active development, not production-proven.** The repo is large and
